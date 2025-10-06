@@ -114,7 +114,7 @@ My approach to Insurance cost prediction involved the following steps:
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/Insurance-Cost-Prediction.git
+git clone https://github.com/Shilpachhatani/Insurance-Cost-Prediction.git
 
 # Navigate into the folder
 cd Insurance-Cost-Prediction
@@ -130,5 +130,5 @@ Please fork the repository, open an issue, or submit a pull request.
 
 ## 📬 Contact
 
-- GitHub: `AhsanNFt`
-- Email: `syedahsan0991@gmail.com`.
+- GitHub: `Shilpachhatani`
+- Email: `shilpachhatani669@gmail.com`.
